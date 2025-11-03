@@ -1,0 +1,59 @@
+# .gitignore para este projeto de clusterização (Jupyter Notebook + Python)
+
+# 1) Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# 2) Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3) Ambientes virtuais
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# 4) Arquivos de configuração e metadados de pacotes
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+*.egg
+
+# 5) Dados grandes / sensíveis (ajuste conforme sua estrutura)
+# Recomendo manter dados grandes fora do repositório. Exemplo de pasta local com datasets:
+country_data/
+# Se preferir ignorar somente CSV grandes, descomente abaixo
+# *.csv
+
+# 6) IDE / Editor
+.vscode/
+.idea/
+*.sublime-workspace
+
+# 7) OS
+.DS_Store
+Thumbs.db
+
+# 8) Logs e cache
+*.log
+.pytest_cache/
+
+# 9) Outputs e exports
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# 10) Arquivos do conda / pipenv / poetry (opcional)
+# environment.yml
+# .venv/
+
+# Observações:
+# - Edite este arquivo para adicionar/remover pastas de dados que não devem entrar no git.
+# - Se você usa um ambiente Conda, pode querer ignorar a pasta do ambiente (geralmente fora do repo) e versionar apenas environment.yml.
+# - Não adicione caminhos absolutos (ex.: H:/...) no .gitignore; ignore pastas relativas ao repositório ou padrões de arquivo.
